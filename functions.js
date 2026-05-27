@@ -1,11 +1,17 @@
+// Create a function called greet that takes a name parameter
 function greet(name) {
-    console.log("Hello, " + name + "!"); //make greet function return hello,name
     return "Hello, " + name + "!";
 }
 
-greet("Kayla");
-
-function add(a, b){
+// Create a function called add that takes two parameters
+function add(a, b) {
     return a + b;
 }
-console.log(add(22,15));
+
+// Call both functions and store their results in variables
+let greeting = greet("Kayla");
+let sum = add(22, 15);
+
+// Print the results to the console
+console.log(greeting);
+console.log(sum);
